@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.todo{
+    max-width: 600px;
+    margin: 100px auto 0;
+    background-color: #413d3d;
+    padding: 70px 40px 90px;
+    border-radius: 20px;
+}
+
+.todo__title{
+    text-align: center;
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 40px;
+    color: #fff;
+}
+
+.todo__actions{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    background-color: #e0dbdb;
+    border-radius: 25px;
+}
+
+.todo__input{
+    background-color: transparent;
+    padding: 10px 20px;
+    width: 100%;
+    font-size: 18px;
+    border: none;
+    outline: none;
+}
+
+.todo__btn{
+    color: #fff;
+    background-color: #208601;
+    border: none;
+    padding: 16px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.todo__list li{
+    position: relative;
+    list-style: none;
+    font-size: 18px;
+    padding: 12px 25px 12px 50px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.todo__list li::before{
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    top: 12px;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo__list li.checked{
+    color: #a09797;
+    text-decoration: line-through;
+}
+
+.todo__list li.checked::before{
+    content: '\2714';
+    background-color: #208601;
+    color: #fff;
+}
+
+.todo__list li span{
+    position: absolute;
+    right: 0;
+    top: 10px;
+    font-size: 22px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.todo__list li.checked span{
+    color: #a09797;
+}
